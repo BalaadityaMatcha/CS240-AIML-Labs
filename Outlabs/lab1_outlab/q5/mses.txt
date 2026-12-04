@@ -1,0 +1,15 @@
+# All features
+Ridge: (Lambda: 0.001 MSE: 4.067684558550503 ) 
+Lasso: (Lambda: 0.001 MSE: 4.06768848508902 ) 
+# Without x2 
+Ridge: (Lambda: 0.001 MSE: 6.158288839549802 ) 
+Lasso: (Lambda: 0.001 MSE: 6.158292473804044 ) 
+# Without x3
+Ridge: (Lambda: 0.001 MSE: 4.071041576694841 ) 
+Lasso: (Lambda: 0.001 MSE: 4.071045590671506 ) 
+# Without x4
+Ridge: (Lambda: 0.001 MSE: 5.1178493560397476 ) 
+Lasso: (Lambda: 0.001 MSE: 5.117852998381862 ) 
+# Without x5
+Ridge: (Lambda: 0.001 MSE: 4.197977848716559 ) 
+Lasso: (Lambda: 0.001 MSE: 4.197981671585561 )

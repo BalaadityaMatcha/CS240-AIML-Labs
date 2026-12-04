@@ -1,0 +1,6 @@
+{
+  "ols_test_mse": 8.43040704896077,
+  "best_lambda_grid": 0.1,
+  "best_lambda_random": 0.010249418224531227,
+  "best_ridge_test_mse": 8.330129675363892
+}

@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-02-01_05-59-33",
+  "total_experiments": 4,
+  "experiments": [
+    {
+      "function": "rosenbrock",
+      "name": "rosenbrock",
+      "final_mse": 8.638129531333448e-05,
+      "iterations": 10000,
+      "condition_number": null
+    },
+    {
+      "function": "rotated_anisotropic",
+      "name": "sigma_very_small",
+      "final_mse": -24.73873803608463,
+      "iterations": 100000,
+      "condition_number": 1.0000000281151618
+    },
+    {
+      "function": "rotated_anisotropic",
+      "name": "sigma_max_100",
+      "final_mse": -0.20076360228633836,
+      "iterations": 55034,
+      "condition_number": 100.00000150321526
+    },
+    {
+      "function": "rotated_anisotropic",
+      "name": "sigma_all_equal",
+      "final_mse": -0.0764947532603641,
+      "iterations": 6467,
+      "condition_number": 1.0000000281151604
+    }
+  ]
+}
